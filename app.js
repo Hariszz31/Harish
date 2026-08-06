@@ -290,6 +290,7 @@ function addExerciseRow(prefill = {}) {
   const row = document.createElement('div'); row.className = 'exercise-row';
   row.innerHTML = `
     <input type="text" placeholder="Exercise name" value="${esc(prefill.name||'')}" class="ex-name"/>
+    <input type="number" placeholder="weight" min="1" value="${prefill.weight||''}" class="ex-weight"/>
     <input type="number" placeholder="Sets" min="1" value="${prefill.sets||''}" class="ex-sets"/>
     <input type="number" placeholder="Reps" min="1" value="${prefill.reps||''}" class="ex-reps"/>
     <button type="button" class="remove-ex-btn">✕</button>
